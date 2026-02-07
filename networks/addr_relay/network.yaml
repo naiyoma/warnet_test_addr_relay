@@ -1,0 +1,233 @@
+caddy:
+  enabled: true
+fork_observer:
+  configQueryInterval: 10
+  enabled: true
+nodes:
+- addnode:
+  - tank-0001
+  - tank-0032
+  image:
+    tag: '29.0'
+  name: tank-0000
+- addnode:
+  - tank-0002
+  - tank-0016
+  image:
+    tag: '29.0'
+  name: tank-0001
+- addnode:
+  - tank-0003
+  - tank-0005
+  image:
+    tag: '29.0'
+  name: tank-0002
+- addnode:
+  - tank-0004
+  - tank-0037
+  image:
+    tag: '29.0'
+  name: tank-0003
+- addnode:
+  - tank-0005
+  - tank-0021
+  image:
+    tag: '29.0'
+  name: tank-0004
+- addnode:
+  - tank-0006
+  - tank-0017
+  image:
+    tag: '29.0'
+  name: tank-0005
+- addnode:
+  - tank-0007
+  - tank-0017
+  image:
+    tag: '29.0'
+  name: tank-0006
+- addnode:
+  - tank-0008
+  - tank-0016
+  image:
+    tag: '29.0'
+  name: tank-0007
+- addnode:
+  - tank-0009
+  - tank-0001
+  image:
+    tag: '29.0'
+  name: tank-0008
+- addnode:
+  - tank-0010
+  - tank-0005
+  image:
+    tag: '29.0'
+  name: tank-0009
+- addnode:
+  - tank-0011
+  - tank-0021
+  image:
+    tag: '29.0'
+  name: tank-0010
+- addnode:
+  - tank-0012
+  - tank-0008
+  image:
+    tag: '29.0'
+  name: tank-0011
+- addnode:
+  - tank-0013
+  - tank-0016
+  image:
+    tag: '29.0'
+  name: tank-0012
+- addnode:
+  - tank-0014
+  - tank-0016
+  image:
+    tag: '29.0'
+  name: tank-0013
+- addnode:
+  - tank-0015
+  - tank-0030
+  image:
+    tag: '29.0'
+  name: tank-0014
+- addnode:
+  - tank-0016
+  - tank-0031
+  image:
+    tag: '29.0'
+  name: tank-0015
+- addnode:
+  - tank-0017
+  image:
+    tag: '29.0'
+  name: tank-0016
+- addnode:
+  - tank-0018
+  image:
+    tag: '29.0'
+  name: tank-0017
+- addnode:
+  - tank-0019
+  image:
+    tag: '29.0'
+  name: tank-0018
+- addnode:
+  - tank-0020
+  image:
+    tag: '29.0'
+  name: tank-0019
+- addnode:
+  - tank-0021
+  image:
+    tag: '29.0'
+  name: tank-0020
+- addnode:
+  - tank-0022
+  image:
+    tag: '29.0'
+  name: tank-0021
+- addnode:
+  - tank-0023
+  image:
+    tag: '29.0'
+  name: tank-0022
+- addnode:
+  - tank-0024
+  image:
+    tag: '29.0'
+  name: tank-0023
+- addnode:
+  - tank-0025
+  - tank-0037
+  image:
+    tag: '29.0'
+  name: tank-0024
+- addnode:
+  - tank-0026
+  - tank-0022
+  image:
+    tag: '29.0'
+  name: tank-0025
+- addnode:
+  - tank-0027
+  image:
+    tag: '29.0'
+  name: tank-0026
+- addnode:
+  - tank-0028
+  - tank-0035
+  image:
+    tag: '29.0'
+  name: tank-0027
+- addnode:
+  - tank-0029
+  - tank-0024
+  image:
+    tag: '29.0'
+  name: tank-0028
+- addnode:
+  - tank-0030
+  - tank-0010
+  image:
+    tag: '29.0'
+  name: tank-0029
+- addnode:
+  - tank-0031
+  - tank-0007
+  image:
+    tag: '29.0'
+  name: tank-0030
+- addnode:
+  - tank-0032
+  - tank-0028
+  image:
+    tag: '29.0'
+  name: tank-0031
+- addnode:
+  - tank-0033
+  - tank-0023
+  image:
+    tag: '29.0'
+  name: tank-0032
+- addnode:
+  - tank-0034
+  - tank-0025
+  image:
+    tag: '29.0'
+  name: tank-0033
+- addnode:
+  - tank-0035
+  - tank-0007
+  image:
+    tag: '29.0'
+  name: tank-0034
+- addnode:
+  - tank-0036
+  - tank-0021
+  image:
+    tag: '29.0'
+  name: tank-0035
+- addnode:
+  - tank-0037
+  image:
+    tag: '29.0'
+  name: tank-0036
+- addnode:
+  - tank-0038
+  image:
+    tag: '29.0'
+  name: tank-0037
+- addnode:
+  - tank-0039
+  image:
+    tag: '29.0'
+  name: tank-0038
+- addnode:
+  - tank-0000
+  image:
+    tag: '29.0'
+  name: tank-0039
