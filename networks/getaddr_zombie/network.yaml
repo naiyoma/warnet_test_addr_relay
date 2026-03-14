@@ -1,0 +1,230 @@
+caddy:
+  enabled: true
+fork_observer:
+  configQueryInterval: 20
+  enabled: true
+nodes:
+- addnode:
+  - tank-0001
+  - tank-0014
+  - tank-0010
+  - tank-0002
+  - tank-0008
+  - tank-0015
+  - tank-0016
+  - tank-0005
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0000
+- addnode:
+  - tank-0002
+  - tank-0017
+  - tank-0008
+  - tank-0010
+  - tank-0007
+  - tank-0006
+  - tank-0012
+  - tank-0016
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0001
+- addnode:
+  - tank-0003
+  - tank-0007
+  - tank-0010
+  - tank-0017
+  - tank-0013
+  - tank-0006
+  - tank-0018
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0002
+- addnode:
+  - tank-0004
+  - tank-0016
+  - tank-0017
+  - tank-0006
+  - tank-0009
+  - tank-0001
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0003
+- addnode:
+  - tank-0005
+  - tank-0012
+  - tank-0013
+  - tank-0017
+  - tank-0001
+  - tank-0007
+  - tank-0008
+  - tank-0009
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0004
+- addnode:
+  - tank-0006
+  - tank-0012
+  - tank-0010
+  - tank-0017
+  - tank-0018
+  - tank-0009
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0005
+- addnode:
+  - tank-0007
+  - tank-0008
+  - tank-0000
+  - tank-0012
+  - tank-0016
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0006
+- addnode:
+  - tank-0008
+  - tank-0016
+  - tank-0012
+  - tank-0011
+  - tank-0019
+  - tank-0003
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0007
+- addnode:
+  - tank-0009
+  - tank-0010
+  - tank-0011
+  - tank-0014
+  - tank-0002
+  - tank-0013
+  - tank-0018
+  - tank-0015
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0008
+- addnode:
+  - tank-0010
+  - tank-0019
+  - tank-0001
+  - tank-0006
+  - tank-0007
+  - tank-0011
+  - tank-0016
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0009
+- addnode:
+  - tank-0011
+  - tank-0003
+  - tank-0006
+  - tank-0014
+  - tank-0018
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0010
+- addnode:
+  - tank-0012
+  - tank-0004
+  - tank-0014
+  - tank-0019
+  - tank-0015
+  - tank-0017
+  - tank-0005
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0011
+- addnode:
+  - tank-0013
+  - tank-0000
+  - tank-0018
+  - tank-0003
+  - tank-0014
+  - tank-0016
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0012
+- addnode:
+  - tank-0014
+  - tank-0001
+  - tank-0003
+  - tank-0010
+  - tank-0019
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0013
+- addnode:
+  - tank-0015
+  - tank-0003
+  - tank-0001
+  - tank-0017
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0014
+- addnode:
+  - tank-0016
+  - tank-0004
+  - tank-0002
+  - tank-0017
+  - tank-0018
+  - tank-0007
+  - tank-0006
+  - tank-0005
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0015
+- addnode:
+  - tank-0017
+  - tank-0002
+  - tank-0014
+  - tank-0013
+  - tank-0010
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0016
+- addnode:
+  - tank-0018
+  - tank-0006
+  - tank-0013
+  - tank-0008
+  - tank-0009
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0017
+- addnode:
+  - tank-0019
+  - tank-0006
+  - tank-0009
+  - tank-0014
+  - tank-0004
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0018
+- addnode:
+  - tank-0000
+  - tank-0008
+  - tank-0015
+  - tank-0001
+  - tank-0012
+  image:
+    repository: naiyoma/bitcoin
+    tag: "99.0.1"
+  name: tank-0019
