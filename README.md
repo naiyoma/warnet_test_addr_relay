@@ -22,3 +22,10 @@ Key findings:
 - Without the fix, dead addresses would persist indefinitely in addrman
 
 Network config: 20 nodes, regtest, custom image naiyoma/bitcoin:99.0.1
+
+
+
+
+
+
+![zombie addr plot](zombie_addr_plot.png)
